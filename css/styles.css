@@ -1,0 +1,243 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Banner */
+.banner {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+}
+
+/* Categorías */
+.category-filters {
+    margin-bottom: 1.5rem;
+}
+
+.category-btn {
+    margin: 0.25rem;
+    transition: all 0.3s ease;
+}
+
+.category-btn.active {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* Productos */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 1.5rem;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-card .card-img-top {
+    height: 200px;
+    object-fit: contain;
+    padding: 1rem;
+    background-color: #fff;
+}
+
+.product-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card .card-title {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    height: 2.5rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.product-card .card-text {
+    color: #6c757d;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    flex-grow: 1;
+    height: 3rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.product-card .price {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #0d6efd;
+    margin-bottom: 0.5rem;
+}
+
+.product-card .rating {
+    margin-bottom: 1rem;
+    color: #ffc107;
+}
+
+.product-card .btn-add-cart {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Carrito */
+.quantity-control {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quantity-control button {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #dee2e6;
+    background-color: #f8f9fa;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.quantity-control input {
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    border: 1px solid #dee2e6;
+    border-left: none;
+    border-right: none;
+}
+
+/* Botón flotante de contacto */
+.floating-contact-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+}
+
+.floating-contact-btn button {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Footer */
+footer {
+    background-color: #212529;
+    color: #fff;
+    padding: 3rem 0 1.5rem;
+}
+
+footer h5 {
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+footer .social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+footer .social-icons a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+footer ul li {
+    margin-bottom: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 767.98px) {
+    .banner {
+        padding: 2rem 0;
+    }
+    
+    .product-card .card-img-top {
+        height: 180px;
+    }
+    
+    .floating-contact-btn {
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .floating-contact-btn button {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .banner h1 {
+        font-size: 2rem;
+    }
+    
+    .product-card .card-img-top {
+        height: 160px;
+    }
+    
+    .category-filters {
+        justify-content: center;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Estilos para el modal de pago */
+.payment-icons {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.payment-icons i {
+    margin-right: 0.5rem;
+    color: #6c757d;
+}
+
+/* Estilos para el modal de confirmación */
+.confirmation-icon {
+    font-size: 5rem;
+    color: #28a745;
+    margin-bottom: 1rem;
+}
